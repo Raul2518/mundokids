@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Lilita+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilo.css">
+    <title>Mundo Kids</title>
+    <link rel="icon" type="image/png" href="Imagens/icon.png">
+</head>
+<body>
+    <header id="topo">
+    <div class="container grid-topo">
+        <h1>
+            <a href="index.html">
+                <img class="img1" src="Imagens/logo.png">
+            </a>
+        </h1>
+        <nav id="menu-topo">
+            <ul>
+                <li><a href="index.html" class="atual">Pàgina Inicial</a></li>
+                <li><a href="explorarcolecao.html">Produtos</a></li>
+                <li><a href="nossahistoria.html">Nossa História</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+        <h2><span class="texto-azul"> Vestindo a Infância com <br> Carinho</span></h2>
+        <h3 id="texto-preto">
+            Descubra nossa coleção especial de roupas<br>
+            confortáveis e cheias de estilo para os seus pequenos.
+        </h3>
+        <img class="img2" src="Imagens/image 1.png">
+    </div>
+</header>
+    <section id="contato">
+        <div class="container">
+            <h3>Entre em Contato</h3>
+            <form action="enviar.php" method="post" class="form-contato">
+            
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+            
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+            
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(XX) XXXXX-XXXX">
+            
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem" required></textarea>
+            
+            <button type="submit" class="bt-azul">Enviar</button>
+            </form>
+        </div>
+    </section>
+    <footer id="rodape">
+        <div class="container grid-rodape">
+            <nav id="menu-topo">
+            <ul>
+                <li><a href="index.html" class="atual">Pàgina Inicial</a></li>
+                <li><a href="explorarcolecao.html">Produtos</a></li>
+                <li><a href="nossahistoria.html">Nossa História</a></li>
+                <li><a href="">Contato</a></li>
+            </ul>
+            <br>
+            <p>(11) 94567-3210</p>
+         </nav>
+        </div>
+    </footer>
+</body>
+</html>
